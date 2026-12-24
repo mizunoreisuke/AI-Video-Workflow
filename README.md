@@ -34,10 +34,10 @@
 
 </details>
 
-### 详细模板
+### 详细提示词模板
 
 <details>
-<summary><strong>展开详细模板 · 从构图到交付，共 9 项</strong></summary>
+<summary><strong>展开详细提示词模板 · 从构图到交付，共 9 项</strong></summary>
 
 点击代码框右上角的复制按钮。只改你关心的【字段】即可。默认直接制作，需要审阅时把模式改成【分步确认】。
 
