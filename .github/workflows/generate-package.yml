@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       prompt:
-        description: '一句话创意 · 例如：深冬，一个人在山上望向战火中的城市'
+        description: 'Private copies only · 仅在私有副本输入一句话创意'
         type: string
       mode:
         description: '制作模式 · 其余选项可保持默认'
@@ -45,6 +45,8 @@ on:
 permissions: {}
 jobs:
   package:
+    name: Build ZIP in private copy
+    if: github.event.repository.private == true
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
