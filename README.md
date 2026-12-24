@@ -1,12 +1,32 @@
+<div align="center">
+
 # AI Video Workflow
 
-[中文使用指南](#中文使用指南) · [English guide](#english-guide)
+**一句话，生成一份视频制作包。**  
+Turn a single sentence into a portable video production brief.
 
-用一句话生成视频制作包，交给支持文件处理的 AI 助手制作固定机位、真人实拍质感的视频。
+[中文使用指南](#中文使用指南)　·　[English guide](#english-guide)　·　[Release v3.4.0](https://github.com/mizunoreisuke/AI-Video-Workflow/releases/tag/v3.4.0)
 
-Turn a single sentence into a portable production brief for a fixed-camera video with a live-action look. Upload the ZIP to a file-capable AI assistant such as ChatGPT or Claude.
+[![宫门独行 · The Palace Gate — a lone figure in crimson approaches through snow](Palace-Gate.jpg)](https://github.com/mizunoreisuke/AI-Video-Workflow/releases/tag/v3.4.0)
+
+**宫门独行　/　THE PALACE GATE**  
+V09　 ·　 10 s　 ·　 3840 × 2160　 ·　 60 fps
+
+[下载预览 / Preview MP4 · 1.4 MB](https://github.com/mizunoreisuke/AI-Video-Workflow/releases/download/v3.4.0/Palace-Gate-720p.mp4)　 ·　 [下载原片 / Original MP4 · 30 MB](https://github.com/mizunoreisuke/AI-Video-Workflow/releases/download/v3.4.0/Palace-Gate-4K60.mp4)
+
+</div>
+
+---
 
 ## 中文使用指南
+
+《宫门独行》是早期 V09 工程的实拍风格参考片。镜头始终停在门外，朱红门扇框住雪中的大殿。看人物走近时披风如何向一侧扬起，脚下的雪如何随落步散开。
+
+**v3.4 更新了案例和使用指南。** 当前生成器会打包创意、制作步骤与验收标准。它不会直接渲染这段原片。下方提示词用于描述类似镜头。
+
+### 第一次使用
+
+有仓库写入权限时，直接打开 [制作包生成器](https://github.com/mizunoreisuke/AI-Video-Workflow/actions/workflows/generate-package.yml)。其他使用者请先点右上角 **Fork → Create fork**，再到自己副本的 **Actions** 按提示启用工作流。公开仓库中的运行信息和制作包可能对他人可见，请只使用可公开的创意。
 
 ### 快速开始
 
@@ -37,6 +57,16 @@ GitHub 生成的是任务 ZIP。绿色对勾表示打包成功。包内要求接
 
 ## English guide
 
+**The Palace Gate** is a reference film from the earlier V09 project. The camera stays outside the gate as a lone figure approaches. Notice how the cloak catches the wind while the doorway stays perfectly still.
+
+[Download the preview](https://github.com/mizunoreisuke/AI-Video-Workflow/releases/download/v3.4.0/Palace-Gate-720p.mp4) · [Download the original 4K60 film](https://github.com/mizunoreisuke/AI-Video-Workflow/releases/download/v3.4.0/Palace-Gate-4K60.mp4)
+
+Version 3.4 adds the showcase and updated documentation. The generator packages a production brief for an assistant such as ChatGPT or Claude. The example prompt describes a similar shot. The original film was produced separately.
+
+### First visit
+
+With write access, open the [package generator](https://github.com/mizunoreisuke/AI-Video-Workflow/actions/workflows/generate-package.yml). Otherwise, select **Fork → Create fork**, then open **Actions** in your copy and enable workflows if prompted. Run information and artifacts in public repositories may be accessible to others. Use only prompts you can share publicly.
+
 ### Quick start
 
 1. Open **Actions → AI Video Package Generator → Run workflow**. Keep the `main` branch selected.
@@ -63,3 +93,7 @@ For an unoccupied scene, set **Characters** to **None**. When using both prompts
 A green check confirms that GitHub built the ZIP. The brief asks the receiving assistant to create an 8K clean background, composite separate environmental effects and optional character performances, then grade and encode the video in the cloud. It excludes video generation models, AI frame interpolation and 3D modeling. No local software installation is required.
 
 Actual output depends on the assistant's image tools, code execution environment and computing resources. If it cannot open the ZIP, extract and upload the files individually. Run the workflow again whenever you need a fresh package.
+
+## Credits and usage
+
+The showcase film and poster are provided for viewing. No additional redistribution rights are granted by this showcase. See the [release notes](https://github.com/mizunoreisuke/AI-Video-Workflow/releases/tag/v3.4.0) for motion credits. Contact the repository owner before reusing material outside its applicable license.
