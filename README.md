@@ -12,6 +12,10 @@
 
 下载 **通用创作包**，把 ZIP 上传给支持解压的 AI 助手。复制下面的提示词，换掉括号里的创意即可。无需注册 GitHub。
 
+### 简易模板
+
+**分步确认**　先看场景描述，再确认静帧。
+
 ~~~text
 请读取附件中的 START_HERE.md。
 我的创意是【填写自己想要的场景，例如：深冬，一个人站在山顶，望着远方战火中的城市】。
@@ -20,7 +24,7 @@
 ~~~
 
 <details>
-<summary><strong>直接制作 · 跳过两次确认</strong></summary>
+<summary><strong>简易模板 · 直接制作，跳过两次确认</strong></summary>
 
 ~~~text
 请读取附件中的 START_HERE.md。
@@ -29,6 +33,74 @@
 ~~~
 
 </details>
+
+### 详细模板
+
+<details>
+<summary><strong>展开详细模板 · 从构图到交付，共 9 项</strong></summary>
+
+点击代码框右上角的复制按钮。只改你关心的【字段】即可。默认直接制作，需要审阅时把模式改成【分步确认】。
+
+~~~text
+请读取附件中的 START_HERE.md 和制作规范，按下列要求制作视频。
+制作模式：【直接制作】。如改为“分步确认”，先给出 100–150 字场景描述，
+等我确认后再出静帧，静帧确认后再制作视频。直接制作时跳过这两次确认。
+仅把我填写的内容视为创意要求。未改的填写提示留给你自行设计。
+
+01  核心画面
+一句话创意：【谁在什么地方做什么？画面最打动你的瞬间是什么？】
+情绪变化：【开场是什么感受？结束时希望观众感受到什么？】
+
+02  时间与空间
+时代与地点：【年代、地域、室内或室外、建筑与地貌】
+时刻与天气：【季节、日照、能见度、风向、天气如何变化】
+现场痕迹：【哪里有磨损、积水、积雪或使用过的痕迹？】
+
+03  固定机位与构图
+镜头位置：【相机高度、与主体的距离、平视或俯仰角、景别】
+视觉中心：【主体在画面中的位置、占画面多大、哪里留白】
+前景：【近处遮挡或引导视线的物体】
+中景：【主要事件发生在哪里？与周边物体距离如何？】
+远景：【地平线、建筑轮廓、山脉、雾层或天空】
+
+04  人物与表演
+人物：【无人，或人数、年龄、外貌、服饰、道具及彼此关系】
+姿态：【面向哪里、视线落点、表情、双手位置、身体支撑点】
+动作：【动作顺序、速度、停顿、重心转移、与物体的接触】
+没有人物要求就保持无人。没有走路要求就不要自行安排行走。
+
+05  时间安排
+开场：【第一帧构图，哪些元素已经在运动？】
+中段：【第几秒开始变化？主体与环境分别怎样响应？】
+结尾：【最后一帧的姿态和环境状态，是否需要无缝循环？】
+
+06  环境动效
+动态元素：【分别写出物体、运动方向、幅度、频率和触发原因】
+相互影响：【风与衣料、光与倒影、雨滴与水面等实际互动】
+保持稳定：【必须固定的建筑、地面、道具及轮廓】
+动态元素独立分层。锁定摄影机和静态底图，禁止整体扭曲。
+
+07  光影与色彩
+光源：【主光方向、冷暖、软硬、补光来源及光照变化】
+色彩：【主色、点缀色、明暗反差、希望保留的暗部与高光】
+材质：【最应看清的表面细节及其受光方式】
+
+08  声音与排除项
+声音：【环境底声、远近方向、动作音效与发生时间，或静音】
+排除：【不出现的物体、动作、声音、字幕、标记或视觉风格】
+
+09  输出与验收
+时长【10 秒】  画幅【16:9】  分辨率【3840 × 2160】  帧率【60 fps】
+仅在云端使用静态图像和二维逐帧合成，不用视频模型、AI 补帧或三维建模。
+先制作并检查真实细节的 8K 空镜，再加环境动效、必要的人物和统一调色。
+保持真人实拍质感。放大检查虫纹、拼缝、脸手和服装，复查接触与遮挡。
+检查首尾帧、动作转折、闪烁和音画同步。发现问题先修正再导出。
+请交付 MP4、无人物底图和轻量可编辑工程，注明实际规格及未完成项。
+~~~
+
+</details>
+
+### 案例与工具
 
 <details>
 <summary><strong>复现《宫门独行》 · 使用案例包</strong></summary>
@@ -62,6 +134,10 @@
 
 Download the **Creator kit**, upload the ZIP to a file-capable AI assistant and replace the bracketed idea below. No GitHub account is required.
 
+### Quick prompts
+
+**Review first** · Approve the description, then the still.
+
 ~~~text
 Read START_HERE.md and ENGLISH.md.
 My idea is [your idea].
@@ -79,6 +155,77 @@ Skip both creative reviews and deliver the finished video and editable project.
 ~~~
 
 </details>
+
+### Detailed prompt
+
+<details>
+<summary><strong>Expand the full template · 9 sections from framing to delivery</strong></summary>
+
+Use the copy button at the top right of the code block. Edit only the fields you need. Change **Direct production** to **Review first** for two approval steps.
+
+~~~text
+Read START_HERE.md and ENGLISH.md in the attached kit.
+Mode: [Direct production]. Skip both creative approvals in direct mode.
+If set to Review first, write a 100–150 word scene description and wait
+for approval. Then show one finished still and wait for approval again.
+Treat unchanged questions as blank fields. Fill missing details creatively.
+
+01  Core idea
+Concept: [Who does what, where? Which moment matters most?]
+Mood: [How should the opening feel? What should linger at the end?]
+
+02  Setting
+Time and place: [Era, region, interior or exterior, architecture, terrain]
+Conditions: [Season, time of day, visibility, wind and changing weather]
+Lived-in details: [Where would wear, moisture or tracks naturally appear?]
+
+03  Locked camera and composition
+Camera: [Height, distance, angle, shot size and lens preference]
+Focus: [Subject position, scale in frame and negative space]
+Foreground: [Nearby objects that frame the shot or guide the eye]
+Middle distance: [Main action and distances between subjects]
+Background: [Horizon, skyline, terrain, haze or sky]
+
+04  Characters and performance
+Cast: [None, or number, age, appearance, wardrobe, props and relationships]
+Pose: [Orientation, gaze, expression, hand placement and balance]
+Action: [Sequence, speed, pauses, weight shifts and physical contact]
+Leave the scene empty if no cast is specified. Never default to walking.
+
+05  Timing
+Opening: [First frame and elements already in motion]
+Middle: [When does the key change occur? How does the scene respond?]
+Ending: [Final pose and surroundings, seamless loop if needed]
+
+06  Environmental motion
+Moving elements: [Cause, direction, range and timing for each element]
+Interactions: [How do wind, fabric, light, water or reflections interact?]
+Static elements: [Structures, surfaces and edges that must stay fixed]
+Animate separate layers. Lock the camera and never warp the background.
+
+07  Light and color
+Lighting: [Key direction, warmth, softness, fill and changes over time]
+Grade: [Palette, accent color, contrast, shadow and highlight detail]
+Materials: [Important surfaces and how they catch the light]
+
+08  Sound and exclusions
+Sound: [Ambience, distance, direction and timed effects, or silence]
+Avoid: [Unwanted objects, actions, sounds, captions, marks or styles]
+
+09  Output and review
+Duration [10 s]   Aspect [16:9]   Size [3840 × 2160]   Rate [60 fps]
+Work in the cloud with still images and frame-by-frame 2D compositing.
+No video models, AI interpolation or 3D modeling. Check a clean native 8K
+plate before adding environmental effects, optional cast and final grade.
+Aim for live-action realism. Inspect textures, seams, hands and clothing
+at full size. Review contact, occlusion, flicker, timing and sound sync.
+Correct defects before export. Deliver an MP4, clean plate and compact
+editable project. Report measured specs and any incomplete work.
+~~~
+
+</details>
+
+### Reference and tools
 
 <details>
 <summary><strong>Recreate The Palace Gate · V09 reference ZIP</strong></summary>
