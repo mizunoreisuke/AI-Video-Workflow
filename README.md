@@ -40,8 +40,8 @@ GitHub 生成的是任务 ZIP。绿色对勾表示打包成功。包内要求接
 ### Quick start
 
 1. Open **Actions → AI Video Package Generator → Run workflow**. Keep the `main` branch selected.
-2. Enter your idea in **一句话创意** (short prompt), **完整场景提示词** (detailed scene), or both. Leave passwords and API keys out of the form.
-3. Choose **制作模式** (production mode). Defaults target 10 seconds, 4K, 16:9 and 60 fps, with automatic character selection and audio enabled.
+2. Enter your idea in the first text field (short prompt), the text field below the mode selector (detailed scene), or both. Leave passwords and API keys out of the form.
+3. Choose a production mode from the dropdown below the short prompt. Defaults target 10 seconds, 4K, 16:9 and 60 fps, with automatic character selection and audio enabled.
 4. Click **Run workflow** at the bottom of the form. Once the run has a green check, open it and download the ZIP under **Artifacts**. Downloads are retained for 7 days.
 5. Upload the ZIP to an AI assistant that can extract archives. Send this message with it.
 
@@ -55,11 +55,11 @@ For an unoccupied scene, set **Characters** to **None**. When using both prompts
 
 | Mode | What happens after upload |
 | --- | --- |
-| 分步确认 · Step-by-step review | The assistant drafts a scene description in 100–150 Chinese characters. Reply “Approve scene” to see a still, then “Approve still and produce the video” to proceed. Request changes at either stage. |
-| 直接生成 · Direct production | The assistant reviews the scene and still internally and proceeds without waiting for creative approvals. |
+| Step-by-step review (first option) | The assistant drafts a scene description in 100–150 Chinese characters. Reply "Approve scene" to see a still, then "Approve still and produce the video" to proceed. Request changes at either stage. |
+| Direct production (second option) | The assistant reviews the scene and still internally and proceeds without waiting for creative approvals. |
 
 ### What the package does
 
 A green check confirms that GitHub built the ZIP. The brief asks the receiving assistant to create an 8K clean background, composite separate environmental effects and optional character performances, then grade and encode the video in the cloud. It excludes video generation models, AI frame interpolation and 3D modeling. No local software installation is required.
 
-Actual output depends on the assistant’s image tools, code execution environment and computing resources. If it cannot open the ZIP, extract and upload the files individually. Run the workflow again whenever you need a fresh package.
+Actual output depends on the assistant's image tools, code execution environment and computing resources. If it cannot open the ZIP, extract and upload the files individually. Run the workflow again whenever you need a fresh package.
