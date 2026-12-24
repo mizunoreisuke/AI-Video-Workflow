@@ -36,6 +36,8 @@
 
 ### 详细提示词模板
 
+想让画面更精细、更有个人风格？推荐使用**详细提示词模板**，从镜头构图、人物动作到光影色调，都可以按你的想法来设定。
+
 <details>
 <summary><strong>展开详细提示词模板 · 从构图到交付，共 9 项</strong></summary>
 
@@ -157,6 +159,8 @@ Skip both creative reviews and deliver the finished video and editable project.
 </details>
 
 ### Detailed prompt
+
+For finer control and a look that reflects your personal style, use the **detailed prompt** to specify framing, character movement, lighting and color.
 
 <details>
 <summary><strong>Expand the full template · 9 sections from framing to delivery</strong></summary>
