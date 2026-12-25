@@ -22,6 +22,18 @@ A portable, prompt-driven workflow that helps creators turn an idea into a struc
 
 ---
 
+## THE WORKFLOW
+
+A clear path from the first idea to a reviewed deliverable.
+
+<div align="center">
+
+<img src="assets/workflow-overview.svg" width="100%" alt="AI Video Workflow overview: idea, scene design, still review, production, quality review and delivery">
+
+</div>
+
+---
+
 ## 开始创作
 
 下载 **通用创作包**，把 ZIP 上传给支持解压的 AI 助手。复制下面的提示词，换掉括号里的创意即可。无需注册 GitHub。
