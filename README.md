@@ -1,12 +1,26 @@
-<div align="center">
+<div align="left">
 
-<a href="https://github.com/mizunoreisuke/AI-Video-Workflow/releases/tag/v3.4.0"><img src="cinema.jpg" width="100%" alt="AI Video Workflow · 宫门独行 The Palace Gate"></a>
+# AI Video Workflow
 
-<a href="https://github.com/mizunoreisuke/AI-Video-Workflow/releases/download/v3.4.0/AI-Video-Creator.zip"><img src="creator.svg?v=34" width="49%" alt="下载通用创作包 · Creator kit"></a> <a href="https://github.com/mizunoreisuke/AI-Video-Workflow/releases/download/v3.4.0/Palace-Gate-V09-Reference.zip"><img src="reference.svg?v=34" width="49%" alt="下载案例包 · V09 reference"></a>
+**A creative production system for AI-assisted filmmaking.**
 
-[中文](#开始创作)　 ·　 [English](#quick-start)　 ·　 [观看案例 / Preview](https://github.com/mizunoreisuke/AI-Video-Workflow/releases/download/v3.4.0/Palace-Gate-720p.mp4)　 ·　 [4K60](https://github.com/mizunoreisuke/AI-Video-Workflow/releases/download/v3.4.0/Palace-Gate-4K60.mp4)
+A portable, prompt-driven workflow that helps creators turn an idea into a structured video project — from scene design and still approval to motion, review, and delivery.
+
+[中文使用指南](#开始创作)　·　[English quick start](#quick-start)　·　[案例预览](https://github.com/mizunoreisuke/AI-Video-Workflow/releases/download/v3.4.0/Palace-Gate-720p.mp4)　·　[4K60 成片](https://github.com/mizunoreisuke/AI-Video-Workflow/releases/download/v3.4.0/Palace-Gate-4K60.mp4)
 
 </div>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/mizunoreisuke/AI-Video-Workflow/releases/tag/v3.4.0"><img src="cinema.jpg" width="100%" alt="AI Video Workflow · The Palace Gate"></a>
+
+<a href="https://github.com/mizunoreisuke/AI-Video-Workflow/releases/download/v3.4.0/AI-Video-Creator.zip"><img src="creator.svg?v=34" width="49%" alt="Download creator kit"></a> <a href="https://github.com/mizunoreisuke/AI-Video-Workflow/releases/download/v3.4.0/Palace-Gate-V09-Reference.zip"><img src="reference.svg?v=34" width="49%" alt="Download reference project"></a>
+
+</div>
+
+---
 
 ## 开始创作
 
