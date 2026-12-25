@@ -12,41 +12,41 @@
       <text x="16" y="62" fill="#171717" font-size="19" font-weight="600">Idea</text>
       <text x="16" y="84" fill="#777" font-size="12">Creative brief</text>
     </g>
-    <g transform="translate(264 190)">
+    <g transform="translate(248 190)">
       <rect width="160" height="104" rx="4" fill="#fff" stroke="#D8D8D3"/>
       <text x="16" y="28" fill="#999" font-size="12" letter-spacing="1.5">02</text>
       <text x="16" y="62" fill="#171717" font-size="19" font-weight="600">Scene design</text>
       <text x="16" y="84" fill="#777" font-size="12">Setting &amp; framing</text>
     </g>
-    <g transform="translate(472 190)">
+    <g transform="translate(440 190)">
       <rect width="160" height="104" rx="4" fill="#fff" stroke="#D8D8D3"/>
       <text x="16" y="28" fill="#999" font-size="12" letter-spacing="1.5">03</text>
       <text x="16" y="62" fill="#171717" font-size="19" font-weight="600">Still review</text>
       <text x="16" y="84" fill="#777" font-size="12">Approve key frame</text>
     </g>
-    <g transform="translate(680 190)">
+    <g transform="translate(632 190)">
       <rect width="160" height="104" rx="4" fill="#fff" stroke="#D8D8D3"/>
       <text x="16" y="28" fill="#999" font-size="12" letter-spacing="1.5">04</text>
       <text x="16" y="62" fill="#171717" font-size="19" font-weight="600">Production</text>
       <text x="16" y="84" fill="#777" font-size="12">Motion &amp; sound</text>
     </g>
-    <g transform="translate(888 190)">
+    <g transform="translate(824 190)">
       <rect width="160" height="104" rx="4" fill="#fff" stroke="#D8D8D3"/>
       <text x="16" y="28" fill="#999" font-size="12" letter-spacing="1.5">05</text>
       <text x="16" y="62" fill="#171717" font-size="19" font-weight="600">Quality review</text>
       <text x="16" y="84" fill="#777" font-size="12">Inspect &amp; refine</text>
     </g>
-    <g transform="translate(1096 190)">
-      <rect width="48" height="104" rx="4" fill="#171717"/>
-      <text x="12" y="28" fill="#aaa" font-size="12" letter-spacing="1">06</text>
-      <path d="M12 54h22m-7-7 7 7-7 7" fill="none" stroke="#fff" stroke-width="2"/>
-      <text x="12" y="84" fill="#fff" font-size="10">OUT</text>
+    <g transform="translate(1016 190)">
+      <rect width="160" height="104" rx="4" fill="#171717"/>
+      <text x="16" y="28" fill="#aaa" font-size="12" letter-spacing="1.5">06</text>
+      <text x="16" y="62" fill="#fff" font-size="19" font-weight="600">Delivery</text>
+      <text x="16" y="84" fill="#d0d0d0" font-size="12">Final files</text>
     </g>
   </g>
   <g stroke="#B7B7B0" stroke-width="1.5" fill="none">
-    <path d="M220 242h34m-6-5 6 5-6 5"/><path d="M428 242h34m-6-5 6 5-6 5"/>
-    <path d="M636 242h34m-6-5 6 5-6 5"/><path d="M844 242h34m-6-5 6 5-6 5"/>
-    <path d="M1052 242h34m-6-5 6 5-6 5"/>
+    <path d="M220 242h20m-6-5 6 5-6 5"/><path d="M412 242h20m-6-5 6 5-6 5"/>
+    <path d="M604 242h20m-6-5 6 5-6 5"/><path d="M796 242h20m-6-5 6 5-6 5"/>
+    <path d="M988 242h20m-6-5 6 5-6 5"/>
   </g>
   <text x="56" y="332" fill="#999" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1.5">AI VIDEO WORKFLOW  ·  A PORTABLE CREATOR SYSTEM</text>
 </svg>
